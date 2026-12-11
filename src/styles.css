@@ -1,0 +1,212 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 32px 20px;
+  background:
+    radial-gradient(ellipse at 14% 12%, rgba(86, 113, 255, 0.08), transparent 34%),
+    radial-gradient(ellipse at 90% 86%, rgba(64, 193, 169, 0.08), transparent 34%),
+    #f5f7fb;
+}
+
+.list-card {
+  width: min(100%, 560px);
+  min-height: 350px;
+  padding: 42px;
+  border: 1px solid #e8ebf2;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(37, 51, 83, 0.09);
+}
+
+.card-heading {
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #6676d9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 10px 0 8px;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(26px, 5vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.card-heading p {
+  margin: 0;
+  color: #788196;
+  font-size: 14px;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+}
+
+.add-form input {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 0 15px;
+  border: 1px solid #dfe3ed;
+  border-radius: 9px;
+  outline: none;
+  color: #172033;
+  font-size: 14px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.add-form input::placeholder {
+  color: #a0a7b6;
+}
+
+.add-form input:focus {
+  border-color: #6879e6;
+  box-shadow: 0 0 0 3px rgba(104, 121, 230, 0.13);
+}
+
+.add-button {
+  flex: 0 0 auto;
+  min-width: 82px;
+  height: 48px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 9px;
+  background: #596bd8;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.add-button:hover {
+  background: #495ac7;
+}
+
+.add-button:active {
+  transform: translateY(1px);
+}
+
+.empty-state {
+  display: grid;
+  min-height: 105px;
+  margin: 20px 0 0;
+  place-items: center;
+  border: 1px dashed #dfe3ed;
+  border-radius: 10px;
+  color: #8a92a4;
+  font-size: 14px;
+}
+
+.item-list {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item-row {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 10px 8px 15px;
+  border: 1px solid #eaedf3;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.item-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: #30394c;
+  font-size: 14px;
+}
+
+.remove-button {
+  flex: 0 0 auto;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: #fff0ef;
+  color: #c85c57;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+
+.remove-button:hover {
+  background: #ffe2e0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 520px) {
+  .list-card {
+    min-height: 0;
+    padding: 30px 22px;
+  }
+
+  .add-form {
+    gap: 8px;
+  }
+
+  .add-form input {
+    padding: 0 11px;
+    font-size: 13px;
+  }
+
+  .add-button {
+    min-width: 66px;
+    padding: 0 14px;
+  }
+}
